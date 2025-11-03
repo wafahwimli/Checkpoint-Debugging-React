@@ -1,23 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+// src/App.js
+import React from "react";
+import Profile from "./components/Profile";
+import profile from "./assets/profile.jpeg"; // ✅ Import correct d'une image locale
 
 function App() {
+  // ✅ Nom des clés corrigé
+  const user = {
+    name: "Wafa",
+    age: 25,
+    image: profile, // ✅ Utilise l'import React
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Checkpoint Debugging React</h1>
+      {/* ✅ Prop corrigée (user au lieu de userData) */}
+      <Profile user={user} />
     </div>
   );
 }

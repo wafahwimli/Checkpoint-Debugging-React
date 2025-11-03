@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+# 🧩 Checkpoint Debugging React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📘 Description du projet
+Ce projet a pour objectif d'utiliser **React Developer Tools** afin de déboguer une application React.  
+L’application contient plusieurs composants et utilise des props et du state.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🐞 Étapes de débogage
 
-### `npm start`
+### 🔹 Étape 1 : Lancement du projet
+- Exécution de `npm install` puis `npm start`
+- Le projet s’ouvrait sur `localhost:3000` mais affichait une page blanche.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🔹 Étape 2 : Analyse des erreurs
+- Utilisation de **React Developer Tools** pour inspecter les composants.
+- Erreur détectée dans `App.js` : mauvaise importation du composant `Profile`.
+- Erreur dans le chemin de l’image `profile.jpeg` (non trouvée dans `/assets`).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🔹 Étape 3 : Corrections effectuées
+| Problème | Cause | Solution |
+|-----------|--------|----------|
+| Page blanche | Mauvais import du composant | Correction de l'import : `import Profile from './components/Profile';` |
+| Image non affichée | Mauvais chemin vers `profile.jpeg` | Déplacé l’image vers `src/assets/` et corrigé l’import |
+| Composant non exporté | Oubli de `export default Profile;` | Ajout de la ligne à la fin du fichier |
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🧠 Outils utilisés
+- **React Developer Tools**
+- **VS Code / Termux**
+- **npm / Node.js**
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✅ Résultat final
+Après corrections :
+- Le projet s’exécute sans erreur.
+- Tous les composants s’affichent correctement.
+- Les props et le state fonctionnent comme prévu.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🚀 Auteur
+Projet corrigé et documenté par *[ton nom ici]* dans le cadre du checkpoint **Debugging React (GoMyCode)**.
